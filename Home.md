@@ -1,6 +1,6 @@
 For more information regarding AllStarLink, Inc., AllStar, app_rpt and the AllStarLink software visit:
 
-[The AllStarLink Portal](https://allstarlink.org)
+[The AllStarLink Portal](https://www.allstarlink.org)
 
 Official Wiki:
 [AllStarLink Wiki](https://wiki.allstarlink.org)
