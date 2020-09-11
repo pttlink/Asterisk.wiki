@@ -1,3 +1,7 @@
+Read [this](https://github.com/AllStarLink/Asterisk/wiki/Submissions) before submitting a pull request. 
+ 
+***
+
 For more information regarding AllStarLink, Inc., AllStar, app_rpt and the AllStarLink software visit:
 
 [The AllStarLink Portal](https://www.allstarlink.org)
